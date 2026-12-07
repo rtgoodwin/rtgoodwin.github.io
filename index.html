@@ -1,19 +1,22 @@
----
-layout: home
----
-
-<section id="about">
-	<div class="container">
-	  <div class="avatar">
-		<img class="img-circle" src="{{ site.baseurl }}static/img/{{ site.avatar }}" alt="Responsive image">
-	  </div>
-	  <h3>I'm <strong>{{ site.author }}</strong>, a Product Manager and nerd of all trades.</h3>
-	  <h3>Life (and technology) should be fun, and it's my mission to make it so.</h3>
-		<h3>I sometimes blog at <a href="https://medium.com/@rgoodwin/">Medium</a>.</h3>
-
-	  <!-- <h3>Have a look at some of my working <a href="{{ site.baseurl }}/projects.html"> projects</a>.</h3> -->
-	  <h3>Check out my professional history in my <a href="{{site.resume}}">Resume</a>.</h3>
-	  <h3>Contact me at <a href="http://twitter.com/{{ site.twitter }}">@{{ site.twitter }}</a> or by <a href="mailto:{{ site.email }}">email</a>.</h3>
-	  {% include social.html %}
-	</div>
-</section>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richard Goodwin</title>
+  <meta name="description" content="Richard Goodwin, Austin, Texas.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Richard Goodwin</h1>
+    <p class="lede">Engineer in Austin, Texas.</p>
+    <ul class="links">
+      <li><a href="https://comedywham.com">Comedy Wham</a>, Austin comedy listings</li>
+      <!-- Add more links here, one <li> each -->
+    </ul>
+  </main>
+  <footer>&copy; <span id="y"></span> Richard Goodwin</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
